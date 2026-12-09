@@ -1,4 +1,0 @@
-{"level":"INFO","msg":"Server started"}
-{"level":"ERROR","msg":"DB connection failed"}
-{"level":"WARN","msg":"High memory usage"}
-{"level":"ERROR","msg":"Timeout on /api/users"}
