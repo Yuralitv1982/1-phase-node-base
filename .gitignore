@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.pdf
+.env
+.env.*
+!.env.example
+*.swp
+.DS_Store
